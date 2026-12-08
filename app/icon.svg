@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -147.6 586.3 586.3">
+	<!-- OSG logo, from public/logos/osg_logo.svg, centred in a square view box for the tab icon. -->
+	<path fill="#F0822F" d="M293.2,101.3L1.6,196.2l291.5,94.9l291.5-94.9L293.2,101.3z M49.8,192.9l243.3-79.2l243.2,79.2l-243.2,79.2L49.8,192.9z"/>
+	<path fill="#F1A529" stroke="#FFFFFF" stroke-miterlimit="10" d="M293.2,50.6L1.6,145.6l291.5,94.9l291.5-94.9L293.2,50.6z M49.8,142.3l243.3-79.2l243.3,79.2l-243.3,79.3L49.8,142.3z"/>
+	<path fill="#FECC2A" d="M293.2,0L1.6,94.9l291.5,95l291.4-95L293.2,0z M49.8,91.7l243.3-79.2l243.2,79.2l-243.2,79.2L49.8,91.7z"/>
+</svg>
