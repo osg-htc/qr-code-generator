@@ -1,16 +1,12 @@
 {
-  "name": "badger-hub-website",
+  "name": "qr-code-generator",
   "version": "0.1.0",
   "private": true,
   "packageManager": "pnpm@11.5.0",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "postbuild": "next-image-export-optimizer && next-sitemap && node scripts/generate-redirects.mjs",
-    "start": "next start",
-    "lint": "eslint .",
-    "analyze": "ANALYZE=true next build",
-    "unlighthouse:live": "unlighthouse --config-file unlighthouse.config.ts"
+    "lint": "eslint ."
   },
   "dependencies": {
     "@chtc/web-components": "^2.0.13",
@@ -20,11 +16,8 @@
     "@mui/icons-material": "^7.3.11",
     "@mui/material": "^7.3.11",
     "@mui/material-nextjs": "^7.3.10",
-    "@next/bundle-analyzer": "^15.5.28",
-    "@socialgouv/matomo-next": "^1.14.2",
-    "next": "^16.4.2",
-    "next-image-export-optimizer": "^1.20.1",
-    "next-sitemap": "^4.2.3",
+    "next": "^16.5.1",
+    "qrcode.react": "^4.2.0",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
@@ -35,7 +28,6 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "15.4.6",
-    "typescript": "^5.9.3",
-    "unlighthouse": "^0.19.1"
+    "typescript": "^5.9.3"
   }
 }

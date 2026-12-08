@@ -3,7 +3,7 @@ import { siteConfig } from '@/site.config';
 
 /*
  * Web app manifest, emitted at /manifest.webmanifest and linked from every
- * page. Colors are the CHTC theme's values, repeated as literals rather than
+ * page. Colors are the OSG theme's values, repeated as literals rather than
  * imported so this route does not pull MUI's theme factory into the build.
  */
 // `manifest.ts` is a Route Handler, and a statically exported site has no
@@ -18,10 +18,10 @@ export default function manifest(): MetadataRoute.Manifest {
     start_url: '/',
     display: 'browser',
     background_color: '#ffffff',
-    theme_color: '#B61F24',
+    theme_color: '#f6a32a',
     icons: [
       {
-        src: '/logos/chtc.svg',
+        src: '/logos/osg_logo.svg',
         type: 'image/svg+xml',
         sizes: 'any',
         purpose: 'any',
